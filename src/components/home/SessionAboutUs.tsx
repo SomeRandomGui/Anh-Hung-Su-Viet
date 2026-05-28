@@ -26,14 +26,14 @@ export default function SessionAboutUs() {
         </div>
         <div className='flex flex-col lg:flex-row gap-6 mt-6'>
           <Image
-            src='/images/about/img-5.jpg'
+            src='/images/about/img-5.png'
             width={676}
             height={400}
             alt='Đọc sách'
             className="rounded-2xl object-cover w-full md:w-[676px]"
           />
           <Image
-            src='/images/about/img-1.jpg'
+            src='/images/about/img-1.png'
             width={500}
             height={400}
             alt='Đọc sách'
@@ -42,21 +42,21 @@ export default function SessionAboutUs() {
         </div>
         <div className='flex flex-col lg:flex-row gap-6 mt-6'>
           <Image
-            src='/images/about/img-4.jpg'
+            src='/images/about/img-4.png'
             width={336}
             height={400}
             alt='Đọc sách'
             className="rounded-2xl object-cover w-full md:w-[336px]"
           />
           <Image
-            src='/images/about/img-2.jpg'
+            src='/images/about/img-2.png'
             width={480}
             height={400}
             alt='Đọc sách'
             className="rounded-2xl object-cover w-full md:w-[480px]"
           />
           <Image
-            src='/images/about/img-3.jpg'
+            src='/images/about/img-3.png'
             width={336}
             height={400}
             alt='Đọc sách'

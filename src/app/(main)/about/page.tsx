@@ -5,6 +5,7 @@ import './index.css';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import Image from 'next/image';
+import { mockFeedback } from '@/components/home/SessionFeedback';
 import { Book1, Heart, Profile2User } from 'iconsax-react';
 import SessionContact from '@/components/home/SessionContact';
 
@@ -161,13 +162,11 @@ function AboutPage() {
             </Button>
           </div>
           <div className='w-full lg:w-1/2 rounded-2xl overflow-hidden'>
-            <iframe
-              width='560'
-              height='315'
-              src='https://www.youtube.com/embed/FJcBThfsJc0?si=UgKLMp0DIGjYOQ-d'
-              title='YouTube video player'
-              allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
-            ></iframe>
+            <img
+              src='/images/about/img_4.png'
+              alt='About'
+              className='w-full h-auto object-cover rounded-2xl'
+            />
           </div>
         </div>
 
@@ -188,47 +187,45 @@ function AboutPage() {
             </div>
           </div>
           <div className='w-full grid grid-cols-1 lg:grid-cols-2 gap-8'>
-            {[1, 2, 3, 4].map(item => (
-              <div
-                key={item}
-                className='p-8 boxShadow rounded-2xl bg-white relative'
-              >
-                <div className='absolute right-8 top-8'>
-                  <svg
-                    width='52'
-                    height='40'
-                    viewBox='0 0 52 40'
-                    fill='none'
-                    xmlns='http://www.w3.org/2000/svg'
-                  >
-                    <path
-                      d='M30.17 39.34L38.43 20.3L31.22 19.6V0H51.94V17.29L37.87 39.34H30.17ZM0 39.34L8.12 20.3L0.98 19.6V0H21.63V17.29L7.56 39.34H0Z'
-                      fill='#D14EA8'
-                      fillOpacity='0.16'
-                    />
-                  </svg>
-                </div>
-                <div className='flex gap-4 items-center'>
-                  <div className='h-16 w-16 rounded-full bg-gradient-to-r from-primary-main to-secondary-main p-0.25'>
-                    <Image
-                      src='/images/about/avatar_1.jpg'
-                      alt='Avatar'
-                      height={60}
-                      width={60}
-                      className='rounded-full w-full height-full p-0.25'
-                    />
+            {mockFeedback && mockFeedback.length > 0 &&
+              mockFeedback.map(fb => (
+                <div
+                  key={fb.id}
+                  className='p-8 boxShadow rounded-2xl bg-white relative'
+                >
+                  <div className='absolute right-8 top-8'>
+                    <svg
+                      width='52'
+                      height='40'
+                      viewBox='0 0 52 40'
+                      fill='none'
+                      xmlns='http://www.w3.org/2000/svg'
+                    >
+                      <path
+                        d='M30.17 39.34L38.43 20.3L31.22 19.6V0H51.94V17.29L37.87 39.34H30.17ZM0 39.34L8.12 20.3L0.98 19.6V0H21.63V17.29L7.56 39.34H0Z'
+                        fill='#D14EA8'
+                        fillOpacity='0.16'
+                      />
+                    </svg>
                   </div>
-                  <div className='text-lg'>
-                    <div className='font-bold'>Adrienne Nolan</div>
-                    <div className='text-secondary'>Student</div>
+                  <div className='flex gap-4 items-center'>
+                    <div className='h-16 w-16 rounded-full bg-gradient-to-r from-primary-main to-secondary-main p-0.25'>
+                      <Image
+                        src={fb.user.avatar || '/images/about/avatar_1.jpg'}
+                        alt='Avatar'
+                        height={60}
+                        width={60}
+                        className='rounded-full w-full height-full p-0.25'
+                      />
+                    </div>
+                    <div className='text-lg'>
+                      <div className='font-bold'>{fb.user.fullName}</div>
+                      <div className='text-secondary'>Học viên</div>
+                    </div>
                   </div>
+                  <div className='mt-3 text-base text-secondary'>{fb.comment}</div>
                 </div>
-                <div className='mt-3 text-base text-secondary'>
-                  Like this histudy, vulputate at sapien sit amet,auctor iaculis
-                  lorem. In vel hend rerit.
-                </div>
-              </div>
-            ))}
+              ))}
           </div>
         </div>
       </div>

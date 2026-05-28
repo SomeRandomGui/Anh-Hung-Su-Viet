@@ -47,7 +47,7 @@ const HeroBanner = () => {
             }}
             className='bg-secondary-main cursor-pointer w-max px-3 py-1 rounded-full text-white mt-4'
           >
-            Tham gia miễn phí
+            Tham gia ngay hôm nay
           </div>
           <Image
             src='/images/home/user-rating.png'

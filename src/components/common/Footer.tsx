@@ -59,10 +59,10 @@ function Footer() {
             <div className='md:mt-6'>
               <div className='text-xs text-[#637381]'>Gọi cho chúng tôi</div>
               <Link
-                href='tel:+84 123 456 789'
+                href='tel:+84 382566568'
                 className='text-lg font-semibold text-[#212B36]'
               >
-                +84 123 456 789
+                +84 382 566 568
               </Link>
             </div>
             <div className='flex gap-2 items-center'>
@@ -78,7 +78,7 @@ function Footer() {
                   fill='#D9806B'
                 />
               </svg>
-              <div className='text-[#212B36]'>demo@gmail.cc</div>
+              <div className='text-[#212B36]'>longhoang4309@gmail.com</div>
             </div>
             <div className='flex gap-2 items-center'>
               <svg

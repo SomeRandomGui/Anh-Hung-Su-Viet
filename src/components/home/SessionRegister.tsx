@@ -35,7 +35,7 @@ export default function SessionRegister() {
               role='presentation'
               className='w-max bg-white text-black px-5 py-2 rounded-full cursor-pointer font-semibold hover:bg-gray-100 transition'
             >
-              Tham gia miễn phí
+              Tham gia ngay hôm nay
             </div>
           </div>
         </div>
