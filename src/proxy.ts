@@ -48,6 +48,13 @@ export async function middleware(req: NextRequest) {
   return NextResponse.next();
 }
 
+// Provide `proxy` export (and default) for Next's new proxy handler expectation
+export async function proxy(req: NextRequest) {
+  return middleware(req);
+}
+
+export default proxy;
+
 export const config = {
   matcher: ['/((?!_next/static|_next/image|favicon.ico|images/).*)'],
 };
