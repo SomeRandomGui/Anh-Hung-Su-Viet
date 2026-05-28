@@ -106,8 +106,8 @@ function AboutPage() {
             <div className='text-secondary'>
               Anh hùng sử việt là nền tảng học tập trực tuyến hiện đại, mang đến
               trải nghiệm giáo dục linh hoạt và hiệu quả cho học sinh ở mọi lứa
-              tuổi. Với triết lý &#34;học mọi lúc, mọi nơi&#34;, Anh hùng sử việt
-              nổi bật với những tính năng sau:
+              tuổi. Với triết lý &#34;học mọi lúc, mọi nơi&#34;, Anh hùng sử
+              việt nổi bật với những tính năng sau:
             </div>
             <div className='grid grid-cols-1 w-5/6 pt-8 gap-8'>
               {LIST_FOUNDATION.map(item => (
@@ -187,7 +187,8 @@ function AboutPage() {
             </div>
           </div>
           <div className='w-full grid grid-cols-1 lg:grid-cols-2 gap-8'>
-            {mockFeedback && mockFeedback.length > 0 &&
+            {mockFeedback &&
+              mockFeedback.length > 0 &&
               mockFeedback.map(fb => (
                 <div
                   key={fb.id}
@@ -223,7 +224,9 @@ function AboutPage() {
                       <div className='text-secondary'>Học viên</div>
                     </div>
                   </div>
-                  <div className='mt-3 text-base text-secondary'>{fb.comment}</div>
+                  <div className='mt-3 text-base text-secondary'>
+                    {fb.comment}
+                  </div>
                 </div>
               ))}
           </div>
